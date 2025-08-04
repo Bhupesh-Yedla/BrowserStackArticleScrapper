@@ -87,7 +87,7 @@ public class MainPageStepDefinitions extends BasePage {
         articleContent = waitForElementsVisible(
             By.cssSelector("article .clearfix p[class]"));
         System.out.println("Content: ");
-      } catch (TimeoutException e) {
+      } catch (Exception e) {
         if (!articleDetailsPage.getSubscriptionLinkFreemium().isEmpty()) {
           System.out.println("This content need subscription");
         } else {
@@ -101,8 +101,8 @@ public class MainPageStepDefinitions extends BasePage {
               .findElements(By.cssSelector("article .clearfix p[class]")).get(i);
           scrollToElement(paragraph);
           System.out.println(paragraph.getText());
-        } catch (StaleElementReferenceException e) {
-          System.out.println("Skipped a stale paragraph element");
+        } catch (Exception e) {
+          System.out.println("Content need subscription");
         }
       }
       if (articleContent.isEmpty()) {

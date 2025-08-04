@@ -52,7 +52,7 @@ public class DriverManager {
       browserstackOptions.put("userName", "bhupeshyedla1");
       browserstackOptions.put("accessKey", "5pgqvXQyzonqiqkPUUJe");
       browserstackOptions.put("projectName", "BrowserStack Cross browser");
-      browserstackOptions.put("buildName", "browserstack-build-2");
+      browserstackOptions.put("buildName", "browserstack-build-final");
       browserstackOptions.put("sessionName", "Cross-browser run");
 
       if (device.get() != null && realMobile.get() != null) {
